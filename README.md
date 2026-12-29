@@ -60,3 +60,9 @@
 
 - [상세 분석 · 지표 정의 · 한계](docs/analysis.md)
 - [근거 자료와 공개 범위](docs/sources.md)
+
+### 코드와 실행 결과
+
+공개 전이표로 1,641명의 두 주 참여율을 계산하고 같은 사람의 기록을 쌍으로 5,000회 재표집합니다.
+
+[실행 방법과 그래프](reproduce/) · [Python](reproduce/run.py) · [출력](reproduce/result.txt)
